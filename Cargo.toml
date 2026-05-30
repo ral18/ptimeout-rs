@@ -1,0 +1,9 @@
+[package]
+name = "ptimeout-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bram Richter"]
+description = "Run a command with a hard timeout and mirror its exit status."
+license = "MIT"
+
+[dependencies]
